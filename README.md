@@ -14,3 +14,9 @@ Four projects covering machine learning, search and data analysis.
 Use a virtual environment and install Jupyter, numpy, pandas, nltk, scikit-learn, matplotlib, seaborn, plotly and wordcloud. Put your own copy of each dataset beside the corresponding notebook. Launch Jupyter from this directory and run cells in order. Some notebooks download NLTK resources.
 
 The digit classifier has its own setup instructions. Dataset copies and personal notebook outputs are excluded.
+
+
+## Additional prototypes
+
+- [Course review](course-review/sample.py) isolates the transcript parser from a team graduation project. Run `python course-review/sample.py` to process two fictional records. No student files or university connections are included.
+- [Digit drawing interface](DigitRecognition.jsx) is an independent React prototype. It expects a server-side /api/messages endpoint. It is separate from the offline classifier above.
